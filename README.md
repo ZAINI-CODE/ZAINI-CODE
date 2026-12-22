@@ -6,7 +6,7 @@
   <img width="640" src="assets/interests.svg" alt="React + Next.js + FastAPI · ML/DL | LLM Fine-tuning | Computer Vision · Building multi-agent AI systems · Open to Work" />
 </a>
 
-<br/>
+<img width="640" src="assets/midnight.svg" alt="A cat beside a coding desk overlooking a moonlit skyline" />
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ZAINI-CODE&label=Profile%20Views&color=4f46e5&style=flat-square)
 ![Followers](https://img.shields.io/github/followers/ZAINI-CODE?label=Followers&style=flat-square&color=0ea5e9)
@@ -62,18 +62,18 @@ Repository coming soon
 </td>
 <td width="50%" valign="top">
 
-### Study Buddy
-In development
+### CryptoBallot
+Educational voting prototype
 
-An AI study assistant that turns your own learning material into notes, answers and a study plan.
+Follow an encrypted ballot from voter registration to a public tally in a simulated election.
 
-- Generates notes from PDFs, slides and images
-- Answers questions from the material you upload
-- Task management and timetable planning
+- Run a demo election with synthetic voters
+- Export the election records as JSON
+- Verify the tally independently and spot changed results
 
-`React` `TypeScript` `FastAPI` `MongoDB` `Gemini` `LangChain` `FAISS`
+`Python` `Streamlit`
 
-Repository coming soon
+[![View CryptoBallot code](https://img.shields.io/badge/View_code-1e293b?style=flat-square&logo=github&logoColor=white)](https://github.com/ZAINI-CODE/cryptoballot)
 
 </td>
 </tr>
@@ -113,6 +113,12 @@ Built around local restaurants, from browsing the menu to tracking the order.
 </td>
 </tr>
 </table>
+
+## GitHub Analytics
+
+[![135 contributions across 23 active days from January 1 to December 20, 2026. JavaScript leads with 8 of 21 public repositories.](assets/analytics.svg)](https://github.com/ZAINI-CODE?tab=repositories)
+
+<sub>Snapshot taken December 22, 2026. December activity runs through the 20th. Each public repository counts once by primary language, including forks.</sub>
 
 ## Open To
 

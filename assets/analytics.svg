@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="482" viewBox="0 0 760 482">
+<title>GitHub contributions and primary repository languages</title>
+<rect width="760" height="482" rx="16" fill="#101c34"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#ebf4ff">
+<text x="30" y="39" font-size="22" font-weight="600">Contributions</text>
+<text x="730" y="39" text-anchor="end" font-size="18" fill="#acc2df">Jan 1 – Dec 20, 2026</text>
+<text x="30" y="76" font-size="19" fill="#8ce6fc">135 contributions · 23 active days · 3-day longest streak</text>
+<path stroke="#394e71" d="M30 225H730M30 280H730"/>
+<g text-anchor="middle" font-size="17">
+<g transform="translate(61 225)"><rect x="-16" y="-14" width="32" height="14" rx="2" fill="#58cef7"/><text y="-22">7</text><text y="26" fill="#b6cce6">Jan</text></g>
+<g transform="translate(119 225)"><rect x="-16" y="0" width="32" height="0" rx="2" fill="#58cef7"/><text y="-8">0</text><text y="26" fill="#b6cce6">Feb</text></g>
+<g transform="translate(177 225)"><rect x="-16" y="-18" width="32" height="18" rx="2" fill="#58cef7"/><text y="-26">9</text><text y="26" fill="#b6cce6">Mar</text></g>
+<g transform="translate(235 225)"><rect x="-16" y="-4" width="32" height="4" rx="2" fill="#58cef7"/><text y="-12">2</text><text y="26" fill="#b6cce6">Apr</text></g>
+<g transform="translate(293 225)"><rect x="-16" y="-6" width="32" height="6" rx="2" fill="#58cef7"/><text y="-14">3</text><text y="26" fill="#b6cce6">May</text></g>
+<g transform="translate(351 225)"><rect x="-16" y="0" width="32" height="0" rx="2" fill="#58cef7"/><text y="-8">0</text><text y="26" fill="#b6cce6">Jun</text></g>
+<g transform="translate(409 225)"><rect x="-16" y="-44" width="32" height="44" rx="2" fill="#58cef7"/><text y="-52">22</text><text y="26" fill="#b6cce6">Jul</text></g>
+<g transform="translate(467 225)"><rect x="-16" y="-2" width="32" height="2" rx="2" fill="#58cef7"/><text y="-10">1</text><text y="26" fill="#b6cce6">Aug</text></g>
+<g transform="translate(525 225)"><rect x="-16" y="0" width="32" height="0" rx="2" fill="#58cef7"/><text y="-8">0</text><text y="26" fill="#b6cce6">Sep</text></g>
+<g transform="translate(583 225)"><rect x="-16" y="0" width="32" height="0" rx="2" fill="#58cef7"/><text y="-8">0</text><text y="26" fill="#b6cce6">Oct</text></g>
+<g transform="translate(641 225)"><rect x="-16" y="-70" width="32" height="70" rx="2" fill="#58cef7"/><text y="-78">35</text><text y="26" fill="#b6cce6">Nov</text></g>
+<g transform="translate(699 225)"><rect x="-16" y="-112" width="32" height="112" rx="2" fill="#a99aff"/><text y="-120">56</text><text y="26" fill="#b6cce6">Dec</text></g>
+</g>
+<text x="30" y="319" font-size="22" font-weight="600">Primary language</text><text x="730" y="319" font-size="18" text-anchor="end" fill="#acc2df">21 public repositories</text>
+<rect x="30" y="342" width="263.64" height="18" fill="#6fdcf8"/><g transform="translate(30 400)"><circle cx="7" cy="-6" r="6" fill="#6fdcf8"/><text x="23" font-size="18">JavaScript · 8</text></g>
+<rect x="296.64" y="342" width="130.32" height="18" fill="#bca8ff"/><g transform="translate(267 400)"><circle cx="7" cy="-6" r="6" fill="#bca8ff"/><text x="23" font-size="18">Python · 4</text></g>
+<rect x="429.96" y="342" width="96.99" height="18" fill="#7e9fff"/><g transform="translate(504 400)"><circle cx="7" cy="-6" r="6" fill="#7e9fff"/><text x="23" font-size="18">CSS · 3</text></g>
+<rect x="529.95" y="342" width="30.33" height="18" fill="#5fe0c1"/><g transform="translate(30 441)"><circle cx="7" cy="-6" r="6" fill="#5fe0c1"/><text x="23" font-size="18">TypeScript · 1</text></g>
+<rect x="563.28" y="342" width="30.33" height="18" fill="#ffb599"/><g transform="translate(267 441)"><circle cx="7" cy="-6" r="6" fill="#ffb599"/><text x="23" font-size="18">Jupyter Notebook · 1</text></g>
+<rect x="596.61" y="342" width="130.32" height="18" fill="#8399b9"/><g transform="translate(504 441)"><circle cx="7" cy="-6" r="6" fill="#8399b9"/><text x="23" font-size="18">Unclassified · 4</text></g>
+</g></svg>
