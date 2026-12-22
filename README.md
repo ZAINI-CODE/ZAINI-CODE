@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c7d2fe,100:bae6fd&height=230&section=header&text=Muhammad%20Zain&fontSize=54&fontColor=0f172a&fontAlignY=38&desc=Web%20Developer%20%7C%20AI%20Systems%20Engineer%20%26%20Researcher&descSize=20&descColor=334155&descAlignY=58" alt="Muhammad Zain - Web Developer | AI Systems Engineer & Researcher" />
+<img width="100%" src="assets/header.svg" alt="Muhammad Zain — Web Developer | AI Systems Engineer &amp; Researcher" />
 
 <a href="https://iamzaini058.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=4F46E5&center=true&vCenter=true&width=640&height=40&lines=React+%2B+Next.js+%2B+FastAPI;ML%2FDL+%7C+LLM+Fine-tuning+%7C+Computer+Vision;Building+multi-agent+AI+systems;Open+to+Work" alt="Typing animation" />
+  <img width="640" src="assets/interests.svg" alt="React + Next.js + FastAPI · ML/DL | LLM Fine-tuning | Computer Vision · Building multi-agent AI systems · Open to Work" />
 </a>
 
 <br/>
@@ -13,8 +13,6 @@
 ![Status](https://img.shields.io/badge/Status-Open_to_work-16a34a?style=flat-square)
 
 </div>
-
-<br/>
 
 ## About
 
@@ -30,20 +28,16 @@ I hold a **BSCS from Lahore Garrison University**. Its foundation in Computer So
 | **Learning** | Java, C# and .NET |
 | **Open to** | Freelance work, collaborations and new opportunities |
 
-<br/>
-
 ## Tech Stack
 
 | | |
 |:--|:--|
-| **Languages** | ![HTML5](https://img.shields.io/badge/HTML5-1e293b?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-1e293b?style=flat-square&logo=css3&logoColor=1572B6) ![JavaScript](https://img.shields.io/badge/JavaScript-1e293b?style=flat-square&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-1e293b?style=flat-square&logo=typescript&logoColor=3178C6) ![Python](https://img.shields.io/badge/Python-1e293b?style=flat-square&logo=python&logoColor=3776AB) |
+| **Languages** | ![HTML5](https://img.shields.io/badge/HTML5-1e293b?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](assets/css3.svg) ![JavaScript](https://img.shields.io/badge/JavaScript-1e293b?style=flat-square&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-1e293b?style=flat-square&logo=typescript&logoColor=3178C6) ![Python](https://img.shields.io/badge/Python-1e293b?style=flat-square&logo=python&logoColor=3776AB) |
 | **Front-End** | ![React](https://img.shields.io/badge/React-1e293b?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-1e293b?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1e293b?style=flat-square&logo=tailwindcss&logoColor=06B6D4) ![Bootstrap](https://img.shields.io/badge/Bootstrap-1e293b?style=flat-square&logo=bootstrap&logoColor=7952B3) |
 | **Back-End and Data** | ![FastAPI](https://img.shields.io/badge/FastAPI-1e293b?style=flat-square&logo=fastapi&logoColor=009688) ![Node.js](https://img.shields.io/badge/Node.js-1e293b?style=flat-square&logo=nodedotjs&logoColor=339933) ![MongoDB](https://img.shields.io/badge/MongoDB-1e293b?style=flat-square&logo=mongodb&logoColor=47A248) ![Supabase](https://img.shields.io/badge/Supabase-1e293b?style=flat-square&logo=supabase&logoColor=3ECF8E) |
 | **AI / ML** | ![LLM Fine-tuning](https://img.shields.io/badge/LLM_Fine--tuning-1e293b?style=flat-square&logo=huggingface&logoColor=FFD21E) ![Deep Learning](https://img.shields.io/badge/Deep_Learning-1e293b?style=flat-square&logo=tensorflow&logoColor=FF6F00) ![Computer Vision](https://img.shields.io/badge/Computer_Vision-1e293b?style=flat-square&logo=opencv&logoColor=5C3EE8) ![LangChain](https://img.shields.io/badge/LangChain-1e293b?style=flat-square&logo=langchain&logoColor=1C9C8C) ![NumPy](https://img.shields.io/badge/NumPy-1e293b?style=flat-square&logo=numpy&logoColor=4DABCF) ![Pandas](https://img.shields.io/badge/Pandas-1e293b?style=flat-square&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-1e293b?style=flat-square&logo=scikitlearn&logoColor=F7931E) |
-| **Learning** | ![Java](https://img.shields.io/badge/Java-1e293b?style=flat-square&logo=openjdk&logoColor=ED8B00) ![C#](https://img.shields.io/badge/C%23-1e293b?style=flat-square&logo=csharp&logoColor=9B4F96) ![.NET](https://img.shields.io/badge/.NET-1e293b?style=flat-square&logo=dotnet&logoColor=512BD4) |
+| **Learning** | ![Java](https://img.shields.io/badge/Java-1e293b?style=flat-square&logo=openjdk&logoColor=ED8B00) ![C#](assets/csharp.svg) ![.NET](https://img.shields.io/badge/.NET-1e293b?style=flat-square&logo=dotnet&logoColor=512BD4) |
 | **Tools** | ![Git](https://img.shields.io/badge/Git-1e293b?style=flat-square&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-1e293b?style=flat-square&logo=github&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-1e293b?style=flat-square&logo=figma&logoColor=F24E1E) ![Netlify](https://img.shields.io/badge/Netlify-1e293b?style=flat-square&logo=netlify&logoColor=00C7B7) |
-
-<br/>
 
 ## Featured Projects
 
@@ -98,7 +92,7 @@ Connects customers, venue owners and service vendors in a single booking flow.
 
 `React` `TypeScript` `Tailwind CSS` `Supabase`
 
-[![Code](https://img.shields.io/badge/View_code-1e293b?style=flat-square&logo=github&logoColor=white)](https://github.com/ZAINI-CODE/rentplace-finder)
+[![View BookFarm code](https://img.shields.io/badge/View_code-1e293b?style=flat-square&logo=github&logoColor=white)](https://github.com/ZAINI-CODE/rentplace-finder)
 
 </td>
 <td width="50%" valign="top">
@@ -114,13 +108,11 @@ Built around local restaurants, from browsing the menu to tracking the order.
 
 `HTML` `CSS` `JavaScript` `Node.js`
 
-[![Code](https://img.shields.io/badge/View_code-1e293b?style=flat-square&logo=github&logoColor=white)](https://github.com/ZAINI-CODE/Food_delivery_project)
+[![View Food Delivery App code](https://img.shields.io/badge/View_code-1e293b?style=flat-square&logo=github&logoColor=white)](https://github.com/ZAINI-CODE/The-Fooddelivery-Project)
 
 </td>
 </tr>
 </table>
-
-<br/>
 
 ## Open To
 
@@ -129,26 +121,16 @@ Built around local restaurants, from browsing the menu to tracking the order.
 - **Collaborations:** open-source, student projects, AI and web experiments
 - **Roles:** web development and AI engineering
 
-<br/>
-
 ## Connect With Me
 
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-iamzaini058.com-4f46e5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://iamzaini058.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-muhammad--zain58-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-zain58/)
+[![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/muhammad-zain58/)
 [![GitHub](https://img.shields.io/badge/GitHub-ZAINI--CODE-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZAINI-CODE)
 
-<br/>
-
-<table>
-<tr>
-<td align="center">
-  <a href="https://iamzaini058.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1500&color=4F46E5&center=true&vCenter=true&width=480&height=45&lines=Thanks+for+visiting+my+profile;Let's+build+something+great+together" alt="Thanks for visiting my profile" />
-  </a>
-</td>
-</tr>
-</table>
+<a href="https://iamzaini058.com">
+  <img src="assets/footer.svg" alt="Thanks for visiting my profile. Let's build something great together." />
+</a>
 
 </div>

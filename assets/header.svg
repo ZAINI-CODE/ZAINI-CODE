@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 218" width="1080" height="218">
+  <title>Muhammad Zain — Web Developer | AI Systems Engineer &amp; Researcher</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".3">
+      <stop stop-color="#092c46"/><stop offset=".5" stop-color="#0b142b"/><stop offset="1" stop-color="#251e50"/>
+    </linearGradient>
+    <linearGradient id="sea">
+      <stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#4285ff"/><stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1080" height="218" rx="18"/></clipPath>
+    <path id="wave" d="M-540 0 Q-405 -32 -270 0 T0 0 T270 0 T540 0 T810 0 T1080 0 T1350 0 T1620 0 V90 H-540Z"/>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .front {animation: drift 24s linear infinite}
+      .back {animation: drift 32s linear infinite reverse}
+    }
+    @keyframes drift {to {transform:translateX(540px)}}
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="218" fill="url(#sky)"/>
+    <g fill="url(#sea)" stroke="url(#sea)" stroke-width="1.6">
+      <g transform="translate(-145 176)"><use href="#wave" class="back" fill-opacity=".11" stroke-opacity=".5"/></g>
+      <g transform="translate(0 187)"><use href="#wave" class="front" fill-opacity=".22"/></g>
+      <use href="#wave" transform="translate(140 202)" fill-opacity=".28" stroke-opacity=".7"/>
+    </g>
+    <g text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+      <text x="540" y="88" font-size="62" font-weight="700" fill="#f8fafc">Muhammad Zain</text>
+      <text x="540" y="132" font-size="26" fill="#c7e8ff">Web Developer | AI Systems Engineer &amp; Researcher</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="50" viewBox="0 0 640 50">
+  <title>React + Next.js + FastAPI · ML/DL | LLM Fine-tuning | Computer Vision · Building multi-agent AI systems · Open to Work</title>
+  <style>
+    .line {display:none}
+    .caret {visibility:hidden}
+    .first {display:block}
+    @media (prefers-reduced-motion:no-preference) {
+      .line {display:block;opacity:0;animation:show 20s linear infinite}
+      .type {animation:reveal 5s steps(var(--n)) infinite}
+      .caret {visibility:visible;animation:move 5s steps(var(--n)) infinite}
+    }
+    @keyframes show {0%,24%{opacity:1}25%,100%{opacity:0}}
+    @keyframes reveal {0%{clip-path:inset(0 100% 0 0)}40%,100%{clip-path:inset(0 0 0 0)}}
+    @keyframes move {0%{transform:translateX(0)}40%,100%{transform:translateX(var(--w))}}
+  </style>
+  <rect width="640" height="50" rx="10" fill="#101c34"/>
+  <g font-family="Consolas,monospace" font-size="21" fill="#89e9fc">
+    <g class="line first" style="animation-delay:0s;--n:25;--w:325px" transform="translate(157.5 0)">
+      <svg width="325" height="50">
+        <text class="type" style="transform-box:fill-box" y="32" textLength="325" lengthAdjust="spacingAndGlyphs">React + Next.js + FastAPI</text>
+      </svg>
+      <rect class="caret" x="3" y="14" width="2" height="22" fill="#ac9afa"/>
+    </g>
+    <g class="line" style="animation-delay:5s;--n:41;--w:533px" transform="translate(53.5 0)">
+      <svg width="533" height="50">
+        <text class="type" style="transform-box:fill-box" y="32" textLength="533" lengthAdjust="spacingAndGlyphs">ML/DL | LLM Fine-tuning | Computer Vision</text>
+      </svg>
+      <rect class="caret" x="3" y="14" width="2" height="22" fill="#ac9afa"/>
+    </g>
+    <g class="line" style="animation-delay:10s;--n:31;--w:403px" transform="translate(118.5 0)">
+      <svg width="403" height="50">
+        <text class="type" style="transform-box:fill-box" y="32" textLength="403" lengthAdjust="spacingAndGlyphs">Building multi-agent AI systems</text>
+      </svg>
+      <rect class="caret" x="3" y="14" width="2" height="22" fill="#ac9afa"/>
+    </g>
+    <g class="line" style="animation-delay:15s;--n:12;--w:156px" transform="translate(242 0)">
+      <svg width="156" height="50">
+        <text class="type" style="transform-box:fill-box" y="32" textLength="156" lengthAdjust="spacingAndGlyphs">Open to Work</text>
+      </svg>
+      <rect class="caret" x="3" y="14" width="2" height="22" fill="#ac9afa"/>
+    </g>
+  </g>
+</svg>

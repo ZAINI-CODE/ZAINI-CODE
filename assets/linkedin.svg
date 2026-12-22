@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="28" viewBox="0 0 280 28">
+  <title>LinkedIn — muhammad-zain58</title>
+  <rect width="280" height="28" fill="#555"/>
+  <rect x="10" y="6" width="16" height="16" rx="3" fill="#0a66c2"/>
+  <g font-family="Verdana,Arial,sans-serif" fill="white" font-size="11">
+    <text x="18" y="18" font-weight="bold" text-anchor="middle">in</text>
+    <rect x="113" width="167" height="28" fill="#0a66c2"/>
+    <text x="34" y="18" font-weight="bold" letter-spacing="1">LINKEDIN</text>
+    <text x="196" y="18" text-anchor="middle" font-weight="bold" letter-spacing="1">MUHAMMAD-ZAIN58</text>
+  </g>
+</svg>
